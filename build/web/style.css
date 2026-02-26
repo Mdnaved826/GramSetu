@@ -1,0 +1,132 @@
+
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  html{
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #fffef9;
+    color: white;
+    line-height: 1.6;
+  }
+  .gramsetu{
+    font-size: 100px;
+    color: #ffffff;
+  }
+  nav {
+    background-image: url("images/hachathonbg.jpg");
+    background-size: cover;      /* Makes the image cover the entire nav */  /* Keeps it centered */
+    height: 100;
+    background-color: green;
+    padding: 7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  nav h1 {
+    color: white;
+    font-size: 1.8rem;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .section {
+    padding: 3rem 2rem;
+     background-color: rgb(51, 51, 51);
+
+  }
+  
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  button a{
+      text-decoration: none;
+      color: #fffef9
+  }
+  
+  
+  form input,
+  form select,
+  form textarea,
+  form button,
+  .filters input {
+    display: block;
+    width: 80%;
+    margin: 0.75rem 0;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+  
+  .dashboard,
+  .filters {
+    margin-top: 2rem;
+  }
+  
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  
+  .card {
+
+    background-color: black;
+    border-color: white;
+    stroke-width: 5px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(138, 138, 138, 0.1);
+    padding: 1.5rem;
+    transition: transform 0.3s ease;
+    text-decoration: #000000;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px 5px rgb(188, 185, 185);
+  }
+  
+  button {
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-weight: bold;
+  }
+  
+  button:hover {
+    box-shadow: 0 0 15px 5px rgb(188, 185, 185);
+  }
+  
+  #gs{
+      padding: 50px;
+      
+  }

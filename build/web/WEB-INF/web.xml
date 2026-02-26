@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="2.5" xmlns="http://java.sun.com/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd">
+    <servlet>
+        <servlet-name>LoginChecker</servlet-name>
+        <servlet-class>controller.LoginChecker</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>SignupChecker</servlet-name>
+        <servlet-class>controller.SignupChecker</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>ComplainChecker</servlet-name>
+        <servlet-class>controller.ComplainChecker</servlet-class>
+    </servlet>
+    <servlet>
+        <servlet-name>UpdateComplain</servlet-name>
+        <servlet-class>controller.UpdateComplain</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginChecker</servlet-name>
+        <url-pattern>/LoginChecker</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>SignupChecker</servlet-name>
+        <url-pattern>/SignupChecker</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ComplainChecker</servlet-name>
+        <url-pattern>/ComplainChecker</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>UpdateComplain</servlet-name>
+        <url-pattern>/UpdateComplain</url-pattern>
+    </servlet-mapping>
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+    <welcome-file-list>
+        <welcome-file>login.html</welcome-file>
+    </welcome-file-list>
+</web-app>
